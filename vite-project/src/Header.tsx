@@ -15,7 +15,7 @@ function Header({style}:{style?: React.CSSProperties}){
         paddingRight: '2rem',
     };
     return (
-        <div style={Object.assign({},style || {},defaultRootStyle)}>
+        <header style={Object.assign({},style || {},defaultRootStyle)}>
             <div className='header-h4'>GoldX Dashboard</div>
             <div style={{width: '50px',height: 'calc(43px + 3rem)'}}/>
             <div style={{display: 'flex',alignItems: 'center',columnGap: '1.5rem'}}>
@@ -25,7 +25,7 @@ function Header({style}:{style?: React.CSSProperties}){
                 )
             }
             </div>
-        </div>
+        </header>
     );
 }
 
