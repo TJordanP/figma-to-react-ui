@@ -4,42 +4,14 @@ body{
     border: 0;
 }
 
-
-.navbar1-title{
-    /* GOLDX */
-
-    font-family: 'Roboto',sans-serif;
-    font-style: normal;
-    font-weight: 500;
-    font-size: 25px;
-    line-height: 20px;
-    /* identical to box height, or 80% */
-
-    color: #FFFFFF;
-
-
-    /* Inside auto layout */
-    flex: none;
-    order: 1;
-    flex-grow: 0;
-}
-
-.navbar-label{
-    font-family: 'Roboto', sans-serif;
-    font-style: normal;
-    font-weight: 400;
-    font-size: 17px;
-    line-height: 21px;
-    /* identical to box height, or 124% */
+.center{
     display: flex;
+    justify-content: center;
     align-items: center;
-    text-transform: capitalize;
 }
 
-.navbar-label-unselected{
-    color: #DBDBDB;
-}
-
-.navbar-label-selected{
-    color: #FFBF00;
+.topcell{
+    margin-bottom: 1rem;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
 }

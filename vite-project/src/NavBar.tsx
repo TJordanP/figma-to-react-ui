@@ -1,0 +1,49 @@
+import { navBarIcons, navbar1Icon, navbar1Arrow } from './navBarIcons';
+import './navbar.css';
+import './App.css';
+
+function NavBar(){
+  return (
+    <div style={{width:'300px',minHeight: '100vh',background:'#000411',paddingLeft: '1rem'}}>
+      <NavBar1/>
+      <NavBar2/>
+    </div>
+  );
+}
+
+function NavBar1(){
+  return (
+    <div className='topcell' style={{position: 'relative',display:'flex',alignItems:'center',columnGap: '1rem'}}>
+      <div className='center' dangerouslySetInnerHTML={{__html:navbar1Icon}}/>
+      <div className='navbar1-title'>GOLDX</div>
+      <div className='center' dangerouslySetInnerHTML={{__html:navbar1Arrow}} style={{position: 'absolute',left:'calc(100% - 26.38px/2)'}}/>
+    </div>
+  );
+}
+
+function NavBar2(){
+  return (
+    <div>
+      {
+        [
+          'GoldX Dashboard',
+          'Buy GoldX',
+          'My Balance',
+          'Staking',
+          'Referral',
+          'Transactions',
+          'Help',
+          'Logout'
+        ].map(
+          (t,i) => 
+          <div key={i} style={{marginTop:'1.732rem',display: 'flex','columnGap':'2rem'}}>
+            <div className='center' dangerouslySetInnerHTML={{__html: navBarIcons[i]}}/>
+            <div className={'navbar-label '+(i===0?'navbar-label-selected':'navbar-label-unselected')}>{t}</div>
+          </div>
+        )
+      }
+    </div>
+  );
+}
+
+export default NavBar;

@@ -1,0 +1,10 @@
+given 
+A:
+ A1,A2
+B:
+
+how to make B's height to be that of A2(whose height is independent of B) ???
+Cases with interdependency ???
+
+GUI is relational ??!!!!,
+The hierachy is just a more deterministic organization of the components ??
