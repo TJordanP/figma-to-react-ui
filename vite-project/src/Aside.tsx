@@ -1,9 +1,11 @@
 import { section1Background, copyButton } from "./asideIcons";
 import './aside.css';
+import React from "react";
 
-function Aside(){
+function Aside({style}:{style?:React.CSSProperties}){
+    const rootComponentStyles:React.CSSProperties = {};
     return (
-        <div>
+        <div style={Object.assign({},rootComponentStyles,style)}>
             <div style={{background:`url(${section1Background})`,borderRadius: '10px',padding: '1rem',display: 'flex',flexDirection: 'column',justifyContent: 'space-between',rowGap:'4rem'}}>
                 <div style={{display: 'flex',justifyContent: 'space-between',alignItems:'center'}}>
                     <div>
@@ -25,6 +27,9 @@ function Aside(){
                 </div>
                 
             </div>
+            
+            <div style={{height: '3rem'}}/>
+
             <div style={{background: '#111111',borderRadius: '4.8px',padding: '1.5rem'}}>
                 <div>
                     <div className="aside-orange-label" style={{marginBottom:'0.5rem'}}>Refer & Earn Big!</div>

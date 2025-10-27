@@ -4,6 +4,7 @@ import NavBar from './NavBar';
 import Header from './Header';
 import Footer from './Footer';
 import Aside from './Aside';
+import Article1 from './Article1';
 
 function App() {
   return (
@@ -11,8 +12,11 @@ function App() {
       <NavBar/>
       <div style={{flexGrow: 1,background:'#000411',display:'flex',flexDirection:'column'}}>
         <Header style={{borderBottom: 'solid #0D1018 1px'}}/>
-        <main style={{flexGrow: 1}}>
-          <Aside/>
+        <main style={{flexGrow: 1, display: 'flex',marginTop: '1rem'}}>
+          <div className='articles' style={{flexGrow: '1'}}>
+            <Article1/>
+          </div>
+          {/*<Aside style={{minWidth: '500px',paddingRight:'2rem'}}/>*/}
         </main>
         <Footer/>
       </div>
