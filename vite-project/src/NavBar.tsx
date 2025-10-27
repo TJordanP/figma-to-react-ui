@@ -4,7 +4,7 @@ import './App.css';
 
 function NavBar(){
   return (
-    <nav style={{width:'250px',minHeight: '100vh',background:'#000411',paddingLeft: '1rem'}}>
+    <nav style={{width:'250px',minHeight: '100vh',background:'#000411'}}>
       <NavBar1/>
       <NavBar2/>
     </nav>

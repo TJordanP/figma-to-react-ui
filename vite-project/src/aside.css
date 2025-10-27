@@ -1,0 +1,43 @@
+.aside-secondary-label{
+    /* Main Wallet */
+    font-family: 'Roboto',sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 16px;
+    /* identical to box height, or 133% */
+    display: flex;
+    align-items: center;
+
+    color: #6D6D6D;
+}
+
+.aside-primary-label{
+    /* $48.200,00 */
+
+    font-family: 'Inter',sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    /* identical to box height, or 150% */
+    display: flex;
+    align-items: center;
+
+    color: #FFFFFF;
+}
+
+.aside-orange-label{
+    /* Heading 4 → Complete Your Account */
+
+    font-family: 'Roboto',sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 27.3px;
+    line-height: 24px;
+    /* or 89% */
+    display: flex;
+    align-items: center;
+
+    color: #FFBF00;
+}
