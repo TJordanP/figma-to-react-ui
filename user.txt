@@ -1,0 +1,6 @@
+COnvert this project file figma to reactjs
+
+SHould be mobile friendly and fast loading. Include all animations as well
+
+https://docs.google.com/document/d/1aI2_I7FwHh8FsRNj4CptbxMJGpCs1RldOwlq7EJbTOw/edit?usp=sharing
+
