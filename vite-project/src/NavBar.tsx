@@ -36,10 +36,10 @@ function NavBar2(){
           'Logout'
         ].map(
           (t,i) => 
-          <div key={i} style={{marginTop:'1.732rem',display: 'flex','columnGap':'2rem','alignItems': 'center'}}>
+          <a href={`/${t}/#`} key={i} style={{textDecoration:'none',paddingTop:'1.732rem',display: 'flex','columnGap':'2rem','alignItems': 'center'}}>
             <div className='center' dangerouslySetInnerHTML={{__html: navBarIcons[i]}}/>
             <div className={'navbar-label '+(i===0?'navbar-label-selected':'navbar-label-unselected')}>{t}</div>
-          </div>
+          </a>
         )
       }
     </div>
