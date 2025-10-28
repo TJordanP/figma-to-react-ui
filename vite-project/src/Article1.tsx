@@ -4,7 +4,7 @@ import { cryptoCurrencyIcons } from './article1Icons';
 function Article1(){
     return (
     <div style={{display: 'flex',background: '#1A1A1A',width:'fit-content'}}>
-        <div style={{'padding':'2.5em',maxWidth:'815px'}}>
+        <div style={{'padding':'2.5em',maxWidth:'680px'}}>
             <div style={{display: 'flex',columnGap: '2rem'}}>
                 <div>
                     <label className='article1-label' style={{marginBottom:'1rem'}}>Choose a currency</label>

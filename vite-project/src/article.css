@@ -110,3 +110,53 @@ text-align: center;
 color: #FFFFFF;
 
 }
+
+.article2-h3{
+    /* GoldX Price Graph */
+font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 24px;
+/* identical to box height, or 133% */
+display: flex;
+align-items: center;
+
+color: #F9B707;
+
+margin: 0;
+
+
+}
+
+.article2-span{
+    /* On Y-xies Prices */
+font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+/* identical to box height, or 150% */
+display: flex;
+align-items: center;
+
+color: #B3B3C0;
+}
+
+.article1-h4{
+    /* Recently Price Increments */
+
+font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+/* identical to box height, or 150% */
+display: flex;
+align-items: center;
+
+color: #F9B707;
+
+margin: 0;
+
+}
