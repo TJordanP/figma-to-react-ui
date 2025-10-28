@@ -15,11 +15,11 @@ function App() {
         <Header style={{borderBottom: 'solid #0D1018 1px'}}/>
         <main style={{flexGrow: 1, display: 'flex',marginTop: '1rem'}}>
           <div className='articles' style={{flexGrow: '1'}}>
-            {/*<Article1/>*/}
+            <Article1/>
             <div style={{height:'3rem'}}/>
-            <Article2/>
+            {/*<Article2/>*/}
           </div>
-          {/*<Aside style={{minWidth: '500px',paddingRight:'2rem'}}/>*/}
+          <Aside style={{minWidth: '500px',paddingRight:'2rem'}}/>
         </main>
         <Footer/>
       </div>
